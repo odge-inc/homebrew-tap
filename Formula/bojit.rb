@@ -1,14 +1,14 @@
 class Bojit < Formula
   desc "Helper for bojit: runs its AI on your own Claude Code"
   homepage "https://bojit.odge.io"
-  url "https://github.com/odge-inc/homebrew-tap/releases/download/v0.11.4/bojit-0.11.4.mjs"
-  sha256 "a1192cf38294e58feced2b23bf99b5ff1745c917c56ea90e1d51ac03a04a9b9c"
-  version "0.11.4"
+  url "https://github.com/odge-inc/homebrew-tap/releases/download/v0.11.5/bojit-0.11.5.mjs"
+  sha256 "6e590612e37f4fb69ede18e36ee3cb5e8a5f331a93f5cc6bf880c1910cbaf297"
+  version "0.11.5"
   license :cannot_represent
   depends_on "node"
 
   def install
-    libexec.install "bojit-0.11.4.mjs" => "bojit.mjs"
+    libexec.install "bojit-0.11.5.mjs" => "bojit.mjs"
     (bin/"bojit").write <<~SH
       #!/bin/sh
       exec "#{Formula["node"].opt_bin}/node" "#{opt_libexec}/bojit.mjs" "$@"
